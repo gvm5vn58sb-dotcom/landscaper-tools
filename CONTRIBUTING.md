@@ -12,7 +12,7 @@ Thanks for helping. You don't need to be a developer to contribute.
 ## With code
 
 ```bash
-git clone https://github.com/<owner>/landscaper-tools.git
+git clone https://github.com/gvm5vn58sb-dotcom/landscaper-tools.git
 cd landscaper-tools
 python3 -m pip install pytest
 python3 -m pytest

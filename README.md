@@ -25,7 +25,7 @@ that a client can understand.**
 ## Quick start
 
 ```bash
-git clone https://github.com/<owner>/landscaper-tools.git
+git clone https://github.com/gvm5vn58sb-dotcom/landscaper-tools.git
 cd landscaper-tools
 python3 -m gardenplan examples/garden_survey.csv -o plan.svg --dxf plan.dxf --title "Smith garden"
 ```
