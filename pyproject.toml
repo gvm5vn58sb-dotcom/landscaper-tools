@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "landscaper-tools"
+version = "0.1.0"
+description = "Free, open-source tools for landscapers: dimensioned garden plans from site measurements (more modules planned)."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Axel Gouttenoire" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["landscaping", "garden", "survey", "plan", "svg", "dxf"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+gardenplan = "gardenplan.__main__:main"
+
+[tool.setuptools]
+packages = ["gardenplan"]
